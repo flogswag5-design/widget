@@ -18,7 +18,7 @@ jobs:
           gradle-version: 8.7
       - name: Build
         run: |
-          unzip -q ScheduleWidget.zip
+          unzip -q .github/ScheduleWidget.zip
           cd ScheduleWidget
           gradle assembleDebug --no-daemon
       - uses: softprops/action-gh-release@v2
